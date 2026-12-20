@@ -71,6 +71,9 @@ h1 .hl{color:var(--accent)}
 .stage-cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--mute);font-size:.92rem}
 .stage-cap b{color:var(--ink)}
 
+.hero-top{display:grid;grid-template-columns:1fr 240px;gap:48px;align-items:center}
+.hero-photo{width:240px;height:300px;object-fit:cover;border-radius:20px;border:1px solid var(--line);display:block}
+@media(max-width:860px){.hero-top{grid-template-columns:1fr;gap:28px}.hero-photo{width:180px;height:225px}}
 /* ticker */
 .ticker{margin-top:64px;border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .ticker-track{display:flex;width:max-content;animation:tick 30s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:.95rem;color:var(--mute)}
@@ -168,12 +171,16 @@ footer h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
 
 <main id="top">
   <div class="hero"><div class="wrap">
+    <div class="hero-top"><div>
     <p class="eyebrow" data-key="eyebrow">Data Analyst — Power BI · Tableau · SQL</p>
     <h1 data-key="h1">I turn raw data into reports people can <span class="hl">act on.</span></h1>
     <p class="lead" data-key="lead">I'm Ahmed Salem, a freelance data analyst since January 2025. I build Power BI and Tableau dashboards, and write the SQL, DAX and Excel behind them.</p>
     <div class="actions">
       <button type="button" id="live-btn" class="btn solid" data-key="w-live">Explore the dashboard live</button>
       <a class="btn" href="https://salemanalytics.github.io/Portfolio/Ahmed-Salem-CV.pdf" download data-key="btn-cv">Download CV</a>
+    </div>
+    </div>
+    <img class="hero-photo" src="https://salemanalytics.github.io/Portfolio/images/hero.png" alt="Ahmed Salem">
     </div>
 
     <div class="stage rv">
@@ -193,7 +200,7 @@ footer h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
   </div>
 
   <section id="work"><div class="wrap">
-    <h2 class="rv" data-key="work-h">One project, shown in full.</h2>
+    <h2 class="rv" data-key="work-h">Interactive call center dashboard</h2>
     <p class="sub rv" data-key="work-sub">An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report — open it above and explore it yourself.</p>
     <div class="work-grid">
       <div class="rv">
@@ -261,7 +268,7 @@ eyebrow:"Data Analyst — Power BI · Tableau · SQL",
 h1:'I turn raw data into reports people can <span class="hl">act on.</span>',
 lead:"I'm Ahmed Salem, a freelance data analyst since January 2025. I build Power BI and Tableau dashboards, and write the SQL, DAX and Excel behind them.",
 "btn-cv":"Download CV",cap:"Ahmed Salem, data analyst","cap-live":"a live client report, not a mockup.",
-"work-h":"One project, shown in full.",
+"work-h":"Interactive call center dashboard",
 "work-sub":"An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report — open it above and explore it yourself.",
 "w-p2":"It tracks call volume, answer rate, service level, abandon rate and average speed of answer, compares forecast against actual by month, and has a what-if scenario for call volume.",
 "w-tools":"Tools","w-live":"Explore the dashboard live","w-open":"Open full screen ↗",
@@ -282,7 +289,7 @@ eyebrow:"محلل بيانات — Power BI · Tableau · SQL",
 h1:'تحويل البيانات الخام إلى تقارير <span class="hl">تُبنى عليها القرارات.</span>',
 lead:"أنا أحمد سالم، محلل بيانات مستقل منذ يناير 2025. أبني داشبوردات باور بي آي وTableau، وأكتب SQL وDAX وExcel اللي وراها.",
 "btn-cv":"حمّل السيرة الذاتية",cap:"أحمد سالم، محلل بيانات","cap-live":"تقرير عميل حي، مش نموذج تجريبي.",
-"work-h":"مشروع واحد، معروض بالكامل.",
+"work-h":"داشبورد مركز اتصالات تفاعلي",
 "work-sub":"تقرير تفاعلي في باور بي آي عن أداء مركز اتصالات، نفّذته لصالح عميل: جهّزت البيانات، وكتبت معادلات DAX، وصمّمت التقرير — افتحه فوق وجرّبه بنفسك.",
 "w-p2":"يتابع حجم المكالمات ونسبة الرد ومستوى الخدمة ونسبة التخلي ومتوسط زمن الرد، ويقارن المتوقع بالفعلي حسب الشهر، ويتيح تجربة سيناريو «ماذا لو» لزيادة حجم المكالمات.",
 "w-tools":"الأدوات","w-live":"جرّب الداشبورد مباشرة","w-open":"افتحه بملء الشاشة ↗",
