@@ -72,8 +72,9 @@ h1 .hl{color:var(--accent)}
 .stage-cap b{color:var(--ink)}
 
 /* ticker */
-.ticker{margin-top:64px;border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap}
-.ticker-track{display:inline-block;animation:tick 30s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:.95rem;color:var(--mute)}
+.ticker{margin-top:64px;border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker-track{display:flex;width:max-content;animation:tick 30s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:.95rem;color:var(--mute)}
+.ticker-seq{display:inline-block}
 .ticker-track b{color:var(--ink);font-weight:500}
 .ticker-track i{font-style:normal;color:var(--accent);margin:0 18px}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -134,13 +135,19 @@ footer h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
   .about{grid-template-columns:1fr;gap:32px}
   .about figure{max-width:280px}
   .path li{grid-template-columns:1fr;gap:4px}
+  .ticker{white-space:normal;-webkit-mask-image:none;mask-image:none;padding:14px 20px}
+  .ticker-track{animation:none;width:auto;display:block;text-align:center;line-height:2.1}
+  .ticker-seq+.ticker-seq{display:none}
+  .ticker-track i{margin:0 10px}
   nav a:nth-child(2),nav a:nth-child(3){display:none}
   .hero{padding-top:56px}
   section{padding:64px 0}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .ticker-track{animation:none}
+  .ticker{white-space:normal;-webkit-mask-image:none;mask-image:none}
+  .ticker-track{animation:none;width:auto;display:block;text-align:center;line-height:2.1}
+  .ticker-seq+.ticker-seq{display:none}
   .rv{opacity:1;transform:none;transition:none}
   .stage-frame{transform:none;transition:none}
   .btn{transition:none}
@@ -302,7 +309,7 @@ apply(lang);
 
 /* ticker: tools, duplicated for a seamless loop */
 const tools=["Power BI","Tableau","SQL","DAX","Power Query","Excel","Python","KPI Tracking","Trend Analysis"];
-const seq=tools.map(t=>"<b>"+t+"</b>").join("<i>◆</i>")+"<i>◆</i>";
+const seq='<span class="ticker-seq">'+tools.map(t=>"<b>"+t+"</b>").join("<i>◆</i>")+"<i>◆</i></span>";
 document.getElementById("ticker").innerHTML=seq+seq;
 
 /* scroll reveal */
