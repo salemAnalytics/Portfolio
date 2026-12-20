@@ -7,73 +7,149 @@
 <title>Ahmed Salem — Data Analyst</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#faf8f3;--ink:#1c1a16;--mute:#5d594f;--rule:#d8d2c4;--accent:#14532d;--accent-soft:#e7efe6}
+:root{
+  --bg:#0b100e;          /* near-black green */
+  --bg2:#101713;
+  --ink:#f2efe6;         /* warm bone */
+  --mute:#a8b3aa;
+  --line:#26312a;
+  --accent:#e8b33c;      /* confident amber */
+  --accent-ink:#191204;
+  --teal:#2fbf9b;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.65 'IBM Plex Sans',sans-serif}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 'Space Grotesk',sans-serif;overflow-x:hidden}
 [dir=rtl] body{font-family:'IBM Plex Sans Arabic',sans-serif;line-height:1.85}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--rule)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px;flex-wrap:wrap}
-.mark{font-weight:600;color:var(--ink);text-decoration:none}
-nav{display:flex;gap:22px;align-items:center;font-size:.92rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.mono{font-family:'IBM Plex Mono',monospace}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+.mark{font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none;letter-spacing:.01em}
+.mark em{font-style:normal;color:var(--accent)}
+nav{display:flex;gap:26px;align-items:center;font-size:.92rem}
 nav a{color:var(--mute);text-decoration:none}
-nav a:hover{color:var(--accent);text-decoration:underline}
-#lang-btn{font:inherit;font-size:.85rem;background:none;border:1px solid var(--rule);border-radius:4px;padding:4px 12px;cursor:pointer;color:var(--ink)}
-.hero{padding:64px 0 56px;display:grid;grid-template-columns:1fr 260px;gap:56px;align-items:start}
-h1{font:600 clamp(2rem,4.6vw,3.1rem)/1.18 'IBM Plex Serif',serif;letter-spacing:-.01em;max-width:16em}
-[dir=rtl] h1{font-family:'IBM Plex Sans Arabic',sans-serif;line-height:1.45}
-.lead{margin-top:20px;color:var(--mute);max-width:36em}
-.actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border:1px solid var(--ink);border-radius:4px;text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;background:none;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--accent-soft)}
-.btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.solid:hover{background:#0d3d20}
-figure img{width:100%;display:block;border:1px solid var(--rule)}
-figcaption{font-size:.85rem;color:var(--mute);margin-top:8px}
-section{padding:56px 0;border-top:1px solid var(--rule)}
-h2{font:600 clamp(1.5rem,3vw,2rem)/1.25 'IBM Plex Serif',serif;margin-bottom:10px}
-[dir=rtl] h2{font-family:'IBM Plex Sans Arabic',sans-serif}
-.sub{color:var(--mute);max-width:44em}
-.work-grid{display:grid;grid-template-columns:300px 1fr;gap:40px;margin-top:32px;align-items:start}
-.work-grid h3{font-size:1.15rem;line-height:1.4;margin-bottom:12px}
-.work-grid p{color:var(--mute);font-size:.96rem}
-.work-grid p+p{margin-top:10px}
-.tools{margin-top:16px;font-size:.9rem;color:var(--ink)}
-.shot{border:1px solid var(--rule);background:#fff;padding:8px}
-.shot img{width:100%;display:block}
-.shot iframe{width:100%;aspect-ratio:16/9;min-height:400px;border:0;display:block}
-table{width:100%;border-collapse:collapse;margin-top:28px}
-th,td{text-align:start;padding:16px 12px;border-top:1px solid var(--rule);vertical-align:top}
-tr:last-child th,tr:last-child td{border-bottom:1px solid var(--rule)}
-th{width:220px;font-weight:600}
-td{color:var(--mute)}
-.path{list-style:none;margin-top:12px}
-.path li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--rule)}
-.path li:last-child{border-bottom:1px solid var(--rule)}
-.when{color:var(--mute);font-size:.92rem}
-.path p{color:var(--mute);margin-top:2px}
-footer{border-top:1px solid var(--rule);padding:56px 0 40px;background:var(--accent-soft)}
-.fine{margin-top:44px;font-size:.85rem;color:var(--mute)}
-@media(max-width:760px){
- .hero{grid-template-columns:1fr;gap:32px;padding:44px 0}
- figure{max-width:220px}
- .work-grid{grid-template-columns:1fr}
- th{width:auto;display:block;border-bottom:0;padding-bottom:2px}
- td{display:block;border-top:0;padding-top:2px}
- .path li{grid-template-columns:1fr;gap:2px}
- nav{gap:14px} nav a:nth-child(2),nav a:nth-child(3){display:none}
+nav a:hover{color:var(--ink)}
+#lang-btn{font:inherit;font-size:.85rem;background:none;border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer;color:var(--ink)}
+#lang-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+/* hero */
+.hero{position:relative;padding:84px 0 0}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 420px at 85% -10%, rgba(232,179,60,.14), transparent 65%),
+  radial-gradient(560px 380px at -10% 30%, rgba(47,191,155,.10), transparent 65%);
+  pointer-events:none}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+[dir=rtl] .eyebrow{letter-spacing:0}
+h1{font-size:clamp(2.6rem,6.4vw,4.9rem);font-weight:700;line-height:1.04;letter-spacing:-.02em;max-width:15em;margin-top:18px}
+[dir=rtl] h1{line-height:1.35;letter-spacing:0}
+h1 .hl{color:var(--accent)}
+.lead{margin-top:24px;color:var(--mute);font-size:1.12rem;max-width:38em}
+.actions{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.98rem;background:none;cursor:pointer;font-family:inherit;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.btn:hover{border-color:var(--accent);transform:translateY(-2px)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.solid:hover{background:#f3c356}
+
+/* dashboard as hero */
+.stage{margin-top:56px;position:relative}
+.stage-frame{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2);box-shadow:0 40px 90px rgba(0,0,0,.55);transform:perspective(1400px) rotateX(2.5deg);transform-origin:50% 100%;transition:transform .5s ease}
+.stage:hover .stage-frame{transform:perspective(1400px) rotateX(0)}
+.stage-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--mute)}
+.dot{width:10px;height:10px;border-radius:50%;background:#33413a}
+.dot.a{background:var(--accent)} .dot.t{background:var(--teal)}
+.stage-bar span{margin-inline-start:8px}
+.stage img{width:100%;display:block}
+.stage iframe{width:100%;aspect-ratio:16/9;min-height:440px;border:0;display:block;background:#fff}
+.stage-cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--mute);font-size:.92rem}
+.stage-cap b{color:var(--ink)}
+
+/* ticker */
+.ticker{margin-top:64px;border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-block;animation:tick 30s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:.95rem;color:var(--mute)}
+.ticker-track b{color:var(--ink);font-weight:500}
+.ticker-track i{font-style:normal;color:var(--accent);margin:0 18px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+[dir=rtl] .ticker-track{animation-direction:reverse}
+
+section{padding:88px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;line-height:1.12;letter-spacing:-.015em;max-width:20em}
+[dir=rtl] h2{line-height:1.4;letter-spacing:0}
+.sub{color:var(--mute);max-width:46em;margin-top:14px;font-size:1.05rem}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:1fr 340px;gap:56px;margin-top:44px;align-items:start}
+.work-grid p{color:var(--mute)}
+.work-grid p+p{margin-top:14px}
+.kpis{list-style:none;border-top:1px solid var(--line)}
+.kpis li{display:flex;justify-content:space-between;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:.98rem}
+.kpis li span:first-child{color:var(--mute)}
+.kpis li span:last-child{font-family:'IBM Plex Mono',monospace;color:var(--teal);font-size:.88rem;text-align:end}
+.tools{margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:var(--ink)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.skill{padding:34px 30px;background:var(--bg2)}
+.skill+.skill{border-inline-start:1px solid var(--line)}
+.skill h3{font-size:1.15rem;margin-bottom:14px}
+.skill h3::before{content:"";display:block;width:34px;height:4px;background:var(--accent);border-radius:2px;margin-bottom:18px}
+.skill:nth-child(2) h3::before{background:var(--teal)}
+.skill p{color:var(--mute);font-size:.98rem}
+
+/* background */
+.path{list-style:none;margin-top:40px}
+.path li{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.path li:last-child{border-bottom:1px solid var(--line)}
+.when{font-family:'IBM Plex Mono',monospace;font-size:.88rem;color:var(--teal);padding-top:3px}
+.path strong{font-size:1.12rem}
+.path p{color:var(--mute);margin-top:4px;max-width:44em}
+
+/* about strip */
+.about{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
+.about figure{position:relative}
+.about img{width:100%;display:block;border-radius:18px;border:1px solid var(--line)}
+.about figcaption{margin-top:12px;color:var(--mute);font-size:.9rem}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:88px 0 44px;background:
+  radial-gradient(640px 340px at 90% 0%, rgba(232,179,60,.12), transparent 65%), var(--bg2)}
+footer h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.fine{margin-top:56px;font-size:.86rem;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal motion */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+  .work-grid{grid-template-columns:1fr;gap:36px}
+  .skills{grid-template-columns:1fr}
+  .skill+.skill{border-inline-start:0;border-top:1px solid var(--line)}
+  .about{grid-template-columns:1fr;gap:32px}
+  .about figure{max-width:280px}
+  .path li{grid-template-columns:1fr;gap:4px}
+  nav a:nth-child(2),nav a:nth-child(3){display:none}
+  .hero{padding-top:56px}
+  section{padding:64px 0}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker-track{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .stage-frame{transform:none;transition:none}
+  .btn{transition:none}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="mark" href="#top" data-key="name">Ahmed Salem</a>
+  <a class="mark" href="#top"><span data-key="name">Ahmed Salem</span><em>.</em></a>
   <nav>
     <a href="#work" data-key="nav-work">Work</a>
     <a href="#skills" data-key="nav-skills">Skills</a>
@@ -83,109 +159,137 @@ footer{border-top:1px solid var(--rule);padding:56px 0 40px;background:var(--acc
   </nav>
 </div></header>
 
-<main id="top" class="wrap">
-  <div class="hero">
-    <div>
-      <h1 data-key="h1">I turn raw data into reports people can act on.</h1>
-      <p class="lead" data-key="lead">I'm Ahmed Salem, a freelance data analyst since January 2025. I build Power BI and Tableau dashboards, and write the SQL, DAX and Excel behind them.</p>
-      <div class="actions">
-        <a class="btn solid" href="#work" data-key="btn-work">See the dashboard</a>
-        <a class="btn" href="https://salemanalytics.github.io/Portfolio/Ahmed-Salem-CV.pdf" download data-key="btn-cv">Download CV</a>
-      </div>
+<main id="top">
+  <div class="hero"><div class="wrap">
+    <p class="eyebrow" data-key="eyebrow">Data Analyst — Power BI · Tableau · SQL</p>
+    <h1 data-key="h1">I turn raw data into reports people can <span class="hl">act on.</span></h1>
+    <p class="lead" data-key="lead">I'm Ahmed Salem, a freelance data analyst since January 2025. I build Power BI and Tableau dashboards, and write the SQL, DAX and Excel behind them.</p>
+    <div class="actions">
+      <button type="button" id="live-btn" class="btn solid" data-key="w-live">Explore the dashboard live</button>
+      <a class="btn" href="https://salemanalytics.github.io/Portfolio/Ahmed-Salem-CV.pdf" download data-key="btn-cv">Download CV</a>
     </div>
-    <figure>
-      <img src="https://salemanalytics.github.io/Portfolio/images/hero.png" alt="Ahmed Salem">
-      <figcaption data-key="cap">Ahmed Salem, data analyst</figcaption>
-    </figure>
-  </div>
 
-  <section id="work">
-    <h2 data-key="work-h">Selected work</h2>
-    <p class="sub" data-key="work-sub">One project, shown in full. You can open the live report and explore it yourself.</p>
-    <div class="work-grid">
-      <div>
-        <h3>Sallah Call Center Performance Dashboard</h3>
-        <p data-key="w-p1">An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report.</p>
-        <p data-key="w-p2">It tracks call volume, answer rate, service level, abandon rate and average speed of answer, compares forecast against actual by month, and has a what-if scenario for call volume.</p>
-        <p class="tools"><span data-key="w-tools">Tools</span>: <bdi>Power BI · Power Query · DAX</bdi></p>
-        <div class="actions">
-          <button type="button" id="live-btn" class="btn solid" data-key="w-live">Explore it live</button>
-          <a class="btn" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiMTgxYjhhMzEtYzE5MC00OTMwLTgxZGMtZjk2NGVmMWZlOTA5IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9&pageView=fitToPage" data-key="w-open">Open full screen</a>
+    <div class="stage rv">
+      <div class="stage-frame">
+        <div class="stage-bar"><span class="dot a"></span><span class="dot t"></span><span class="dot"></span><span>Sallah — Call Center Performance · Power BI</span></div>
+        <div id="embed">
+          <img src="https://salemanalytics.github.io/Portfolio/images/sallah-dashboard.jpg" alt="Sallah Call Center Performance dashboard: KPI cards, calls offered vs forecast by month, service level by project">
         </div>
       </div>
-      <div class="shot" id="embed">
-        <img src="https://salemanalytics.github.io/Portfolio/images/sallah-dashboard.jpg" alt="Sallah Call Center Performance dashboard: KPI cards, calls offered vs forecast by month, service level by project">
+      <div class="stage-cap">
+        <span><b>Sallah Call Center Performance Dashboard</b> — <span data-key="cap-live">a live client report, not a mockup.</span></span>
+        <a target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiMTgxYjhhMzEtYzE5MC00OTMwLTgxZGMtZjk2NGVmMWZlOTA5IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9&pageView=fitToPage" data-key="w-open">Open full screen ↗</a>
       </div>
     </div>
-    <p class="sub" style="margin-top:28px" data-key="w-more">Earlier web work: a data management app for operations data, and a responsive site for a land-listing business.</p>
-  </section>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+  </div>
 
-  <section id="skills">
-    <h2 data-key="tk-h">Skills</h2>
-    <table>
-      <tr><th data-key="k1">Analysis</th><td data-key="k1-d">SQL, Python, data cleaning and validation, KPI tracking, trend analysis</td></tr>
-      <tr><th data-key="k2">Reporting</th><td data-key="k2-d">Power BI, Tableau, DAX, Power Query, Excel, report design</td></tr>
-      <tr><th data-key="k3">Web, on the side</th><td data-key="k3-d">HTML, CSS, JavaScript, Bootstrap, React</td></tr>
-    </table>
-  </section>
+  <section id="work"><div class="wrap">
+    <h2 class="rv" data-key="work-h">One project, shown in full.</h2>
+    <p class="sub rv" data-key="work-sub">An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report — open it above and explore it yourself.</p>
+    <div class="work-grid">
+      <div class="rv">
+        <p data-key="w-p2">It tracks call volume, answer rate, service level, abandon rate and average speed of answer, compares forecast against actual by month, and has a what-if scenario for call volume.</p>
+        <p data-key="w-more">Earlier web work: a data management app for operations data, and a responsive site for a land-listing business.</p>
+        <p class="tools"><span data-key="w-tools">Tools</span> — <bdi>Power BI · Power Query · DAX</bdi></p>
+      </div>
+      <ul class="kpis rv">
+        <li><span data-key="m1">Call volume</span><span>forecast vs actual</span></li>
+        <li><span data-key="m2">Answer rate</span><span>KPI card</span></li>
+        <li><span data-key="m3">Service level</span><span>by project</span></li>
+        <li><span data-key="m4">Abandon rate</span><span>KPI card</span></li>
+        <li><span data-key="m5">Avg. speed of answer</span><span>KPI card</span></li>
+        <li><span data-key="m6">What-if scenario</span><span>call volume</span></li>
+      </ul>
+    </div>
+  </div></section>
 
-  <section id="background">
-    <h2 data-key="bg-h">Background</h2>
-    <ol class="path">
-      <li><span class="when" data-key="b1-w">Jan 2025 – now</span><div><strong data-key="b1-t">Freelance data analyst</strong><p data-key="b1-d">Dashboards and KPI reporting in Power BI, with SQL, Python and Excel behind them.</p></div></li>
+  <section id="skills" style="padding-top:0"><div class="wrap">
+    <h2 class="rv" data-key="tk-h">Skills</h2>
+    <div class="skills rv">
+      <div class="skill"><h3 data-key="k1">Analysis</h3><p data-key="k1-d">SQL, Python, data cleaning and validation, KPI tracking, trend analysis</p></div>
+      <div class="skill"><h3 data-key="k2">Reporting</h3><p data-key="k2-d">Power BI, Tableau, DAX, Power Query, Excel, report design</p></div>
+      <div class="skill"><h3 data-key="k3">Web, on the side</h3><p data-key="k3-d">HTML, CSS, JavaScript, Bootstrap, React</p></div>
+    </div>
+  </div></section>
+
+  <section id="background" style="padding-top:0"><div class="wrap">
+    <h2 class="rv" data-key="bg-h">Background</h2>
+    <ol class="path rv">
+      <li><span class="when" data-key="b1-w">Jan 2025 – now</span><div><strong data-key="b1-t">Freelance data analyst</strong><p data-key="b1-d">Dashboards and KPI reporting in Power BI and Tableau, with SQL, Python and Excel behind them.</p></div></li>
       <li><span class="when" data-key="b2-w">Apr 2023 – Mar 2025</span><div><strong data-key="b2-t">Freelance front-end developer</strong><p data-key="b2-d">Responsive, data-driven interfaces: a product catalog with dynamic filtering, a data management app, and reporting-style UI components.</p></div></li>
       <li><span class="when" data-key="b3-w">Jun – Aug 2023</span><div><strong data-key="b3-t">Data entry intern, Egypt's Food Company</strong><p data-key="b3-d">Entered, checked and organized company records.</p></div></li>
       <li><span class="when">2024</span><div><strong data-key="b4-t">Bachelor's degree in Management Information Systems</strong></div></li>
     </ol>
-  </section>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap about">
+    <figure class="rv">
+      <img src="https://salemanalytics.github.io/Portfolio/images/hero.png" alt="Ahmed Salem">
+      <figcaption data-key="cap">Ahmed Salem, data analyst</figcaption>
+    </figure>
+    <div class="rv">
+      <h2 data-key="about-h">Reports first. Decoration last.</h2>
+      <p class="sub" data-key="about-p">Every dashboard starts from the decision it has to support: which number, compared to what, and what happens if it moves. The design follows from there.</p>
+    </div>
+  </div></section>
 </main>
 
 <footer id="contact"><div class="wrap">
-  <h2 data-key="c-h">Have data that needs a clear report?</h2>
-  <p class="sub" data-key="c-p">Message me on WhatsApp, or find me on LinkedIn and GitHub.</p>
-  <div class="actions">
+  <h2 class="rv" data-key="c-h">Have data that needs a clear report?</h2>
+  <p class="sub rv" data-key="c-p">Message me on WhatsApp, or find me on LinkedIn and GitHub.</p>
+  <div class="actions rv">
     <a class="btn solid" href="https://wa.me/201092296041" target="_blank" rel="noopener">WhatsApp</a>
     <a class="btn" href="https://www.linkedin.com/in/ahmed-salem-8a7061406/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="https://github.com/salemAnalytics" target="_blank" rel="noopener">GitHub</a>
   </div>
-  <p class="fine">© 2026 Ahmed Salem</p>
+  <p class="fine"><span>© 2026 Ahmed Salem</span><span class="mono">Power BI · Tableau · SQL · Excel</span></p>
 </div></footer>
 
 <script>
 const T={
 en:{title:"Ahmed Salem — Data Analyst",name:"Ahmed Salem","nav-work":"Work","nav-skills":"Skills","nav-bg":"Background","nav-contact":"Contact",
-h1:"I turn raw data into reports people can act on.",
+eyebrow:"Data Analyst — Power BI · Tableau · SQL",
+h1:'I turn raw data into reports people can <span class="hl">act on.</span>',
 lead:"I'm Ahmed Salem, a freelance data analyst since January 2025. I build Power BI and Tableau dashboards, and write the SQL, DAX and Excel behind them.",
-"btn-work":"See the dashboard","btn-cv":"Download CV",cap:"Ahmed Salem, data analyst",
-"work-h":"Selected work","work-sub":"One project, shown in full. You can open the live report and explore it yourself.",
-"w-p1":"An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report.",
+"btn-cv":"Download CV",cap:"Ahmed Salem, data analyst","cap-live":"a live client report, not a mockup.",
+"work-h":"One project, shown in full.",
+"work-sub":"An interactive Power BI report on call center performance, built for a client. I prepared the data, wrote the DAX measures and designed the report — open it above and explore it yourself.",
 "w-p2":"It tracks call volume, answer rate, service level, abandon rate and average speed of answer, compares forecast against actual by month, and has a what-if scenario for call volume.",
-"w-tools":"Tools","w-live":"Explore it live","w-open":"Open full screen",
+"w-tools":"Tools","w-live":"Explore the dashboard live","w-open":"Open full screen ↗",
 "w-more":"Earlier web work: a data management app for operations data, and a responsive site for a land-listing business.",
+m1:"Call volume",m2:"Answer rate",m3:"Service level",m4:"Abandon rate",m5:"Avg. speed of answer",m6:"What-if scenario",
 "tk-h":"Skills",k1:"Analysis","k1-d":"SQL, Python, data cleaning and validation, KPI tracking, trend analysis",
 k2:"Reporting","k2-d":"Power BI, Tableau, DAX, Power Query, Excel, report design",
 k3:"Web, on the side","k3-d":"HTML, CSS, JavaScript, Bootstrap, React",
-"bg-h":"Background","b1-w":"Jan 2025 – now","b1-t":"Freelance data analyst","b1-d":"Dashboards and KPI reporting in Power BI, with SQL, Python and Excel behind them.",
+"bg-h":"Background","b1-w":"Jan 2025 – now","b1-t":"Freelance data analyst","b1-d":"Dashboards and KPI reporting in Power BI and Tableau, with SQL, Python and Excel behind them.",
 "b2-w":"Apr 2023 – Mar 2025","b2-t":"Freelance front-end developer","b2-d":"Responsive, data-driven interfaces: a product catalog with dynamic filtering, a data management app, and reporting-style UI components.",
 "b3-w":"Jun – Aug 2023","b3-t":"Data entry intern, Egypt's Food Company","b3-d":"Entered, checked and organized company records.",
 "b4-t":"Bachelor's degree in Management Information Systems",
+"about-h":"Reports first. Decoration last.",
+"about-p":"Every dashboard starts from the decision it has to support: which number, compared to what, and what happens if it moves. The design follows from there.",
 "c-h":"Have data that needs a clear report?","c-p":"Message me on WhatsApp, or find me on LinkedIn and GitHub."},
 ar:{title:"أحمد سالم — محلل بيانات",name:"أحمد سالم","nav-work":"أعمالي","nav-skills":"المهارات","nav-bg":"مشواري","nav-contact":"تواصل",
-h1:"تحويل البيانات الخام إلى تقارير تُبنى عليها القرارات.",
+eyebrow:"محلل بيانات — Power BI · Tableau · SQL",
+h1:'تحويل البيانات الخام إلى تقارير <span class="hl">تُبنى عليها القرارات.</span>',
 lead:"أنا أحمد سالم، محلل بيانات مستقل منذ يناير 2025. أبني داشبوردات باور بي آي وTableau، وأكتب SQL وDAX وExcel اللي وراها.",
-"btn-work":"شاهد الداشبورد","btn-cv":"حمّل السيرة الذاتية",cap:"أحمد سالم، محلل بيانات",
-"work-h":"من أعمالي","work-sub":"مشروع واحد معروض بالكامل، وتقدر تفتح التقرير الحي وتجرّبه بنفسك.",
-"w-p1":"تقرير تفاعلي في باور بي آي عن أداء مركز اتصالات، نفّذته لصالح عميل: جهّزت البيانات، وكتبت معادلات DAX، وصمّمت التقرير.",
+"btn-cv":"حمّل السيرة الذاتية",cap:"أحمد سالم، محلل بيانات","cap-live":"تقرير عميل حي، مش نموذج تجريبي.",
+"work-h":"مشروع واحد، معروض بالكامل.",
+"work-sub":"تقرير تفاعلي في باور بي آي عن أداء مركز اتصالات، نفّذته لصالح عميل: جهّزت البيانات، وكتبت معادلات DAX، وصمّمت التقرير — افتحه فوق وجرّبه بنفسك.",
 "w-p2":"يتابع حجم المكالمات ونسبة الرد ومستوى الخدمة ونسبة التخلي ومتوسط زمن الرد، ويقارن المتوقع بالفعلي حسب الشهر، ويتيح تجربة سيناريو «ماذا لو» لزيادة حجم المكالمات.",
-"w-tools":"الأدوات","w-live":"جرّبه مباشرة","w-open":"افتحه بملء الشاشة",
+"w-tools":"الأدوات","w-live":"جرّب الداشبورد مباشرة","w-open":"افتحه بملء الشاشة ↗",
 "w-more":"أعمال ويب سابقة: تطبيق لإدارة بيانات التشغيل، وموقع متجاوب لإعلانات الأراضي.",
+m1:"حجم المكالمات",m2:"نسبة الرد",m3:"مستوى الخدمة",m4:"نسبة التخلي",m5:"متوسط زمن الرد",m6:"سيناريو ماذا لو",
 "tk-h":"المهارات",k1:"التحليل","k1-d":"SQL وPython، وتنظيف البيانات والتحقق منها، ومتابعة مؤشرات الأداء، وتحليل الاتجاهات",
 k2:"التقارير","k2-d":"<bdi>Power BI</bdi> و<bdi>Tableau</bdi> و<bdi>DAX</bdi> و<bdi>Power Query</bdi> و<bdi>Excel</bdi>، وتصميم التقارير",
 k3:"الويب إلى جانب التحليل","k3-d":"HTML · CSS · JavaScript · Bootstrap · React",
-"bg-h":"مشواري","b1-w":"يناير 2025 – الآن","b1-t":"محلل بيانات مستقل","b1-d":"داشبوردات وتقارير مؤشرات أداء في باور بي آي، مدعومة بـ SQL وPython وExcel.",
+"bg-h":"مشواري","b1-w":"يناير 2025 – الآن","b1-t":"محلل بيانات مستقل","b1-d":"داشبوردات وتقارير مؤشرات أداء في باور بي آي وTableau، مدعومة بـ SQL وPython وExcel.",
 "b2-w":"أبريل 2023 – مارس 2025","b2-t":"مطوّر واجهات مستقل","b2-d":"واجهات متجاوبة تعتمد على البيانات: كتالوج منتجات بفلترة ديناميكية، وتطبيق لإدارة البيانات، وعناصر واجهة بأسلوب التقارير.",
 "b3-w":"يونيو – أغسطس 2023","b3-t":"متدرب إدخال بيانات، Egypt's Food Company","b3-d":"إدخال سجلات الشركة ومراجعتها وتنظيمها.",
 "b4-t":"بكالوريوس في نظم المعلومات الإدارية",
+"about-h":"التقرير أولًا. الزخرفة أخيرًا.",
+"about-p":"كل داشبورد يبدأ من القرار اللي لازم يدعمه: أي رقم، مقارنة بإيه، وإيه اللي يحصل لو اتحرك. والتصميم بيتبع من هنا.",
 "c-h":"عندك بيانات تحتاج تقريرًا واضحًا؟","c-p":"راسلني على واتساب، أو تجدني على لينكدإن وGitHub."}};
 const btn=document.getElementById("lang-btn");
 let lang=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")||"en";
@@ -195,11 +299,22 @@ document.querySelectorAll("[data-key]").forEach(el=>{const v=T[l][el.dataset.key
 document.title=T[l].title;localStorage.setItem("lang",l);}
 btn.addEventListener("click",()=>{lang=lang==="en"?"ar":"en";apply(lang);});
 apply(lang);
+
+/* ticker: tools, duplicated for a seamless loop */
+const tools=["Power BI","Tableau","SQL","DAX","Power Query","Excel","Python","KPI Tracking","Trend Analysis"];
+const seq=tools.map(t=>"<b>"+t+"</b>").join("<i>◆</i>")+"<i>◆</i>";
+document.getElementById("ticker").innerHTML=seq+seq;
+
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+
 document.getElementById("live-btn").addEventListener("click",function(){
 const box=document.getElementById("embed");const f=document.createElement("iframe");
 f.src="https://app.powerbi.com/view?r=eyJrIjoiMTgxYjhhMzEtYzE5MC00OTMwLTgxZGMtZjk2NGVmMWZlOTA5IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9&pageView=fitToPage";
 f.title="Sallah Call Center Performance Dashboard";f.setAttribute("allowfullscreen","true");
-box.innerHTML="";box.appendChild(f);this.style.display="none";});
+box.innerHTML="";box.appendChild(f);
+document.querySelector(".stage").scrollIntoView({behavior:"smooth",block:"center"});});
 </script>
 </body>
 </html>
